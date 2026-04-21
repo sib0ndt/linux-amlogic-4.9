@@ -1,0 +1,6 @@
+config MT7663
+	tristate "MediaTek MT7661/3 support"
+	depends on MAC80211
+	depends on MMC
+	---help---
+	  This adds support for MT76661/3 SDIO supports.
